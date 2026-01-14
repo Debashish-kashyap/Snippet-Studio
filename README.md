@@ -1,6 +1,7 @@
 # Snippet Studio
 
 Turn your code into beautiful social media images for LinkedIn, Instagram, and more.
+URL : https://snippetstudio.netlify.app/
 
 ## Features
 
