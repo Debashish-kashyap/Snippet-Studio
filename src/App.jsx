@@ -5,12 +5,10 @@ import ThemeSelector from './components/ThemeSelector';
 import { generateImage } from './utils/imageGenerator';
 import './App.css';
 
-const SAMPLE_CODE = `function fibonacci(n) {
-  if (n <= 1) return n;
-  return fibonacci(n - 1) + fibonacci(n - 2);
-}
+const SAMPLE_CODE = `const enter = name => \`👀 Alert: Developer \${name} has entered Snippet Studio. Let's build something awesome!\`;
 
-console.log(fibonacci(10));`;
+console.log(enter("User"));
+console.log("🛠️ Developed by Debashish");`;
 
 function App() {
   const [code, setCode] = useState(SAMPLE_CODE);
